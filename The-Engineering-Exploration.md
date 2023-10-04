@@ -1,5 +1,10 @@
-# Introduction
+# Introduction 
 
+Team Number: A6
+Mentor Name:
+Need Statement:
+
+Team Details:
 |SN.NO.| Name| Branch| Place| Photo|
 |:----:|:--------:|:------:|:-------:|:---------:|
 |1|Amruta|CH|Belagavi|:--------|
