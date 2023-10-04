@@ -1,8 +1,8 @@
 # Introduction 
 
 Team Number: A6
-Mentor Name:
-Need Statement:
+/nMentor Name:
+/nNeed Statement:
 
 Team Details:
 |SN.NO.| Name| Branch| Place| Photo|
